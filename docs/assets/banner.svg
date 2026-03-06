@@ -1,0 +1,64 @@
+<svg width="1280" height="640" viewBox="0 0 1280 640" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="98" y1="76" x2="1176" y2="584" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0F172A"/>
+      <stop offset="0.52" stop-color="#102A43"/>
+      <stop offset="1" stop-color="#1F6FEB"/>
+    </linearGradient>
+    <linearGradient id="card" x1="220" y1="140" x2="980" y2="520" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+    <filter id="blur" x="0" y="0" width="1280" height="640" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="40"/>
+    </filter>
+  </defs>
+
+  <rect width="1280" height="640" rx="32" fill="url(#bg)"/>
+
+  <g filter="url(#blur)" opacity="0.55">
+    <circle cx="196" cy="132" r="122" fill="#F59E0B"/>
+    <circle cx="1096" cy="156" r="132" fill="#38BDF8"/>
+    <circle cx="968" cy="498" r="148" fill="#A78BFA"/>
+  </g>
+
+  <rect x="82" y="88" width="1116" height="464" rx="28" fill="url(#card)" stroke="rgba(255,255,255,0.24)"/>
+
+  <rect x="126" y="128" width="164" height="42" rx="21" fill="#E0F2FE" fill-opacity="0.94"/>
+  <text x="208" y="155" text-anchor="middle" fill="#0F172A" font-size="18" font-family="Segoe UI, Arial, sans-serif" font-weight="700">OPEN SOURCE</text>
+
+  <text x="126" y="238" fill="white" font-size="68" font-family="Segoe UI, Arial, sans-serif" font-weight="800">Awesome AI Creator</text>
+  <text x="126" y="294" fill="#D6E4FF" font-size="26" font-family="Segoe UI, Arial, sans-serif" font-weight="500">
+    Curated repositories for AI writing, short drama,
+  </text>
+  <text x="126" y="332" fill="#D6E4FF" font-size="26" font-family="Segoe UI, Arial, sans-serif" font-weight="500">
+    comic storytelling, video generation, and creator workflows.
+  </text>
+
+  <g>
+    <rect x="126" y="390" width="210" height="94" rx="20" fill="#0B1220" fill-opacity="0.46" stroke="rgba(255,255,255,0.18)"/>
+    <text x="152" y="426" fill="#93C5FD" font-size="16" font-family="Segoe UI, Arial, sans-serif" font-weight="700">PROJECTS</text>
+    <text x="152" y="466" fill="white" font-size="34" font-family="Segoe UI, Arial, sans-serif" font-weight="800">27</text>
+  </g>
+
+  <g>
+    <rect x="360" y="390" width="210" height="94" rx="20" fill="#0B1220" fill-opacity="0.46" stroke="rgba(255,255,255,0.18)"/>
+    <text x="386" y="426" fill="#86EFAC" font-size="16" font-family="Segoe UI, Arial, sans-serif" font-weight="700">CATEGORIES</text>
+    <text x="386" y="466" fill="white" font-size="34" font-family="Segoe UI, Arial, sans-serif" font-weight="800">4</text>
+  </g>
+
+  <g>
+    <rect x="594" y="390" width="210" height="94" rx="20" fill="#0B1220" fill-opacity="0.46" stroke="rgba(255,255,255,0.18)"/>
+    <text x="620" y="426" fill="#FDE68A" font-size="16" font-family="Segoe UI, Arial, sans-serif" font-weight="700">UPDATED</text>
+    <text x="620" y="466" fill="white" font-size="28" font-family="Segoe UI, Arial, sans-serif" font-weight="800">2026-03-06</text>
+  </g>
+
+  <g>
+    <rect x="838" y="166" width="290" height="284" rx="24" fill="#F8FAFC" fill-opacity="0.96"/>
+    <text x="872" y="214" fill="#0F172A" font-size="20" font-family="Segoe UI, Arial, sans-serif" font-weight="800">Focus Areas</text>
+    <text x="872" y="260" fill="#334155" font-size="18" font-family="Segoe UI, Arial, sans-serif">• AI 小说与长篇写作</text>
+    <text x="872" y="300" fill="#334155" font-size="18" font-family="Segoe UI, Arial, sans-serif">• AI 短剧与漫剧生产</text>
+    <text x="872" y="340" fill="#334155" font-size="18" font-family="Segoe UI, Arial, sans-serif">• AI 视频生成与研究</text>
+    <text x="872" y="380" fill="#334155" font-size="18" font-family="Segoe UI, Arial, sans-serif">• 创作者发布与配套工具</text>
+  </g>
+</svg>
