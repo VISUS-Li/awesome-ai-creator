@@ -89,6 +89,7 @@
 | [YumCut](https://github.com/IgorShadurin/app.yumcut.com) | AI 竖屏视频生成器，支持脚本、配音、字幕与批量渲染。 | ![Stars](https://img.shields.io/github/stars/IgorShadurin/app.yumcut.com?style=flat-square) `TypeScript` `2026-02-13` `2026-02-27` |
 | [artcraft](https://github.com/storytold/artcraft) | 面向视觉创作与 filmmaking 的创作引擎。 | ![Stars](https://img.shields.io/github/stars/storytold/artcraft?style=flat-square) `Rust` `2022-03-31` `2026-03-06` |
 | [LightX2V](https://github.com/ModelTC/LightX2V) | 轻量级图生视频推理框架，偏生成工程与基础设施。 | ![Stars](https://img.shields.io/github/stars/ModelTC/LightX2V?style=flat-square) `Python` `2025-03-24` `2026-03-06` |
+| [OrkasVideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio) | 面向编程智能体的本地视频工具包，以可编辑的 `plan.json` 时间线合成、剪辑和转写视频；生成能力可选用自备服务商密钥。 | ![Stars](https://img.shields.io/github/stars/Orkas-AI/Orkas-VideoStudio?style=flat-square) `TypeScript` `2026-06-30` `2026-09-22` |
 
 ## 创作者发布与配套工具
 
