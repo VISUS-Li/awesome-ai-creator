@@ -62,6 +62,7 @@
 | [NovelForge](https://github.com/RhythmicWave/NovelForge) | 卡片式长篇创作系统，支持 JSON Schema 驱动的结构化生成。 | ![Stars](https://img.shields.io/github/stars/RhythmicWave/NovelForge?style=flat-square) `Python` `2025-08-09` `2026-03-06` |
 | [TheStoryNexusTauriApp](https://github.com/vijayk1989/TheStoryNexusTauriApp) | 基于 Tauri 的桌面故事创作应用，适合写作项目组织。 | ![Stars](https://img.shields.io/github/stars/vijayk1989/TheStoryNexusTauriApp?style=flat-square) `TypeScript` `2025-03-02` `2026-02-16` |
 | [webnovel-writer](https://github.com/lingfengQAQ/webnovel-writer) | 基于 Claude Code 的长篇网文辅助创作系统，支持 200 万字量级连载创作。 | ![Stars](https://img.shields.io/github/stars/lingfengQAQ/webnovel-writer?style=flat-square) `Python` `2026-01-02` `2026-03-20` |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - |
 
 ## AI 短剧与漫剧生产
 
