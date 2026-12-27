@@ -77,6 +77,7 @@
 | [horseplay](https://github.com/frank36512/horseplay) | 根据主题词自动生成短剧剧本、分镜、图片与视频的实验项目。 | ![Stars](https://img.shields.io/github/stars/frank36512/horseplay?style=flat-square) `Python` `2026-01-06` `2026-01-08` |
 | [qingmo](https://github.com/truman-world/qingmo) | 从故事到成片的 AI 漫剧短视频平台。 | ![Stars](https://img.shields.io/github/stars/truman-world/qingmo?style=flat-square) `未声明` `2026-02-28` `2026-02-28` |
 | [MultiShotMaster](https://github.com/KlingAIResearch/MultiShotMaster) | 可控多镜头视频生成框架，适合镜头规划与多段叙事。 | ![Stars](https://img.shields.io/github/stars/KlingAIResearch/MultiShotMaster?style=flat-square) `Python` `2026-02-09` `2026-02-22` |
+| [neougc/agent-skills](https://github.com/neougc/agent-skills) | 开源短视频/短剧 Agent 技能包与 3 个零依赖离线 Python CLI（3 秒 Hook 与 6 秒分镜节奏校验、中英文 SRT/VTT 字幕生成、9:16 竖屏安全区检测），可选接远程 MCP 多模型出片。 | ![Stars](https://img.shields.io/github/stars/neougc/agent-skills?style=flat-square) |
 
 ## AI 视频生成与研究能力
 
