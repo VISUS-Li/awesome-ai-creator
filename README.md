@@ -62,6 +62,7 @@
 | [NovelForge](https://github.com/RhythmicWave/NovelForge) | 卡片式长篇创作系统，支持 JSON Schema 驱动的结构化生成。 | ![Stars](https://img.shields.io/github/stars/RhythmicWave/NovelForge?style=flat-square) `Python` `2025-08-09` `2026-03-06` |
 | [TheStoryNexusTauriApp](https://github.com/vijayk1989/TheStoryNexusTauriApp) | 基于 Tauri 的桌面故事创作应用，适合写作项目组织。 | ![Stars](https://img.shields.io/github/stars/vijayk1989/TheStoryNexusTauriApp?style=flat-square) `TypeScript` `2025-03-02` `2026-02-16` |
 | [webnovel-writer](https://github.com/lingfengQAQ/webnovel-writer) | 基于 Claude Code 的长篇网文辅助创作系统，支持 200 万字量级连载创作。 | ![Stars](https://img.shields.io/github/stars/lingfengQAQ/webnovel-writer?style=flat-square) `Python` `2026-01-02` `2026-03-20` |
+| [novel-revision-checker](https://github.com/xgmt1234/novel-revision-checker) | 中文网文改稿质检：逐句相同率查近抄、导语正文重复、AI套话检查、交付门禁，附离线核查页与长篇协作工作流。 | ![Stars](https://img.shields.io/github/stars/xgmt1234/novel-revision-checker?style=flat-square) `Python` `2026-12-30` `2026-12-30` |
 
 ## AI 短剧与漫剧生产
 
